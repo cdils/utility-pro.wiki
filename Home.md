@@ -15,7 +15,7 @@ If you want to pick up the ball and run with Utility Pro, I'd suggest cherry-pic
 
 ## Where can I find support?
 
-If you still have an active theme license, you are welcome to [request support](https://store.carriedils.com/request-support/).
+If you still have an active theme license, you are welcome to [request support](https://store.carriedils.com/request-support/) for 1.x versions of Utility Pro.
 
 **If you do not have an active theme license, no support is available.** The theme is provided as-is.
 
